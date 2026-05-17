@@ -6,9 +6,9 @@ Aşağıdaki bağlantıyı kullanarak projenin detaylı analiz, mimari, veri tab
 
 ---
 
-## 🇹🇷 Türkçe Dokümantasyon (Akademik Proje Vikisi)
+## 📖 Akademik Proje Vikisi
 İnme Risk Analiz Sistemi'nin detaylı tıbbi arka planı, 3 katmanlı yazılım mimarisi, yapay zekâ (SMOTE & GBM) hibrit model formülü, MongoDB JSON şemaları ve REST API uç nokta referans kılavuzuna ulaşmak için:
-👉 **[Akademik Proje Vikisi (TR)](Akademik-Proje-Vikisi-TR)**
+👉 **[Akademik Proje Vikisi Portal Girişi](Akademik-Proje-Vikisi-TR)**
 
 ---
 
